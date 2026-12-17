@@ -16,7 +16,7 @@ The project explores the relationship between demographic characteristics, healt
 
 ## Dataset
 
-The analysis uses a merged dataset containing **319,795 records and 19 columns**. The notebook describes the master dataset as being compiled by merging four individual datasets using the common `p_id` field.
+The analysis uses a merged dataset containing **319,795 records and 19 columns**. The master dataset is compiled by merging four individual datasets using the common `p_id` field.
 
 The variables cover:
 - **Lifestyle:** Smoking, AlcoholDrinking, PhysicalActivity and SleepTime
@@ -27,7 +27,7 @@ The variables cover:
 
 The target is imbalanced: approximately **91.44%** of records are labelled No Heart Disease and **8.56%** Heart Disease.
 
-The notebook expects the merged dataset to be available locally as `master_df.csv`. The dataset itself is not included in this repository unless separately added with appropriate usage rights. The notebook also contains a Google Drive loading path; update that path or use the local CSV loading cell when running it outside Colab.
+The notebook contains a Google Drive loading path; update that path or use the local CSV loading cell when running it outside Colab.
 
 ## Project workflow
 
@@ -122,8 +122,6 @@ Claude was used as a development assistant to help build the web interface and i
 - A dedicated input area where users can enter health and lifestyle information and receive a predicted probability/risk output
 
 The resulting HTML interface was uploaded to GitHub and made publicly viewable using a GitHub link.
-
-**Repository setup note:** Add the actual deployed interface file (for example, `index.html`), exported JavaScript model file (for example, `heart_model.js`), notebook and any chart/assets required by the interface to this repository. Update the filenames below to match the files you upload.
 
 ### Running the notebook
 
